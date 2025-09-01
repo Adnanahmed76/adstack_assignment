@@ -1,16 +1,37 @@
-# adstackmedia
+# 📊 Responsive Dashboard UI (Flutter)
 
-A new Flutter project.
+A **fully responsive Flutter dashboard UI** built for both **Web** and **Mobile**.  
+This project demonstrates responsive design, adaptive navigation (Drawer for mobile, Sidebar for web), and chart integration using [`fl_chart`](https://pub.dev/packages/fl_chart).
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 🚀 Features
 
-A few resources to get you started if this is your first Flutter project:
+- 📱 **Responsive Layout**
+  - Drawer navigation on **mobile**
+  - Sidebar navigation on **web/desktop**
+- 🧭 **Adaptive Navigation**
+  - Shows only "Dashboard" in the drawer for mobile
+- 📊 **Chart Integration**
+  - Line chart using `fl_chart`
+- 🎨 **Modern UI**
+  - Google Fonts
+  - Clean card-based design
+- 🌗 **Ready for State Management**
+  - Easy to extend with Riverpod/Provider/Bloc
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🛠️ Tech Stack
+
+- **Flutter** (3.x)
+- **Dart**
+- **[fl_chart](https://pub.dev/packages/fl_chart)** – for charts
+- **[google_fonts](https://pub.dev/packages/google_fonts)** – custom typography
+
+---
+
+## 📂 Folder Structure
+
